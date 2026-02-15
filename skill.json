@@ -1,0 +1,7 @@
+{
+  "name": "last30days-trending-skill",
+  "description": "Hybrid last-30-days trending engine for AI, Agents, Trading, Custom1, Custom2.",
+  "version": "1.0.0",
+  "main": "skill.js",
+  "author": "Ron + Kozzy"
+}
